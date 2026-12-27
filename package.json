@@ -1,0 +1,25 @@
+{
+  "name": "self_healing_agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishwashahcoder/Self_healing_agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vishwashahcoder/Self_healing_agent/issues"
+  },
+  "homepage": "https://github.com/vishwashahcoder/Self_healing_agent#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
